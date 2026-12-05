@@ -52,7 +52,7 @@ jobs:
         with:
           verify: "false"
       - name: Autofix Text
-        uses: logica-oss/actions-toolkit/autofix-text@bc18039a34dd1c5055c85cdac134ed4e546625fc # v1.2.7
+        uses: logica-oss/actions-toolkit/autofix-text@b6d9a17bd919b8c701d3b7c50f71d26cd18a0bd5 # v1.2.8
         with:
           markdown-globs: |
             **/*.{md,markdown}
