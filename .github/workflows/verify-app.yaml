@@ -21,7 +21,7 @@ jobs:
       actions: read # Lets the wait step poll the autofix workflow run
     steps:
       - name: Wait for autofix
-        uses: logica-oss/actions-toolkit/wait-for-workflow@71e16df8eb77a0337257dee43bab1df592fea06b # v1.2.10
+        uses: logica-oss/actions-toolkit/wait-for-workflow@d4584bb16ae936fb9d191c055c18c44fca3664b1 # v1.2.11
         with:
           workflow-id: autofix.yaml
       - name: Checkout

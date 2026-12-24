@@ -30,7 +30,7 @@ jobs:
           persist-credentials: false
       - name: Create release
         id: release
-        uses: logica-oss/actions-toolkit/release@71e16df8eb77a0337257dee43bab1df592fea06b # v1.2.10
+        uses: logica-oss/actions-toolkit/release@d4584bb16ae936fb9d191c055c18c44fca3664b1 # v1.2.11
         with:
           initial-version: v0.1.0
           create-release: "false"
