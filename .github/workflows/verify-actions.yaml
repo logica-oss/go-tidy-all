@@ -24,4 +24,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Verify actions
-        uses: logica-oss/actions-toolkit/verify-actions@71e16df8eb77a0337257dee43bab1df592fea06b # v1.2.10
+        uses: logica-oss/actions-toolkit/verify-actions@d4584bb16ae936fb9d191c055c18c44fca3664b1 # v1.2.11
