@@ -25,4 +25,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Check release label
-        uses: logica-oss/actions-toolkit/check-release-label@d4584bb16ae936fb9d191c055c18c44fca3664b1 # v1.2.11
+        uses: logica-oss/actions-toolkit/check-release-label@9cfc0c91a4e896a9e71ae2854f79239141a5612c # v1.2.12
